@@ -17,7 +17,7 @@ import {
 // UBAH NAMA & PESAN SPESIAL DI SINI
 // ==========================================
 const CONFIG = {
-  recipientName: 'Amelia Tri Hapsari',
+  recipientName: 'Amelia Tri Hapsary',
   ageTitle: 'Happy Birthday Ke 20!',
   subtitle: 'Untuk seseorang yang telah berperan besar dihidupku walaupun dia gatau seberapa besar peran itu.',
   letterParagraphs: [
