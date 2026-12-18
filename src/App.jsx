@@ -32,7 +32,7 @@ const CONFIG = {
       'Banyak banget hal yang pengen aku obrolin dan ucapin langsung yang rasanya nggak akan pernah cukup kalau cuma lewat layar online. Begitu semuanya sudah membaik dan waktunya tepat. maaf karena tiba-tiba menghilang gitu aja karena aku ngerasa kamu mulai sesak dengan kehadiran orang kek gini, aku ga nyuruh kamu nunggu bahkan aku gatau perasaan mu ke aku, tapi aku usahakan aku selesai dulu dengan diri sendiri, sorry mel kalo aku ganggu kamu, tapi sedikit-sedikit aku mulai tau alasanku dan perasaanku ke kamu',
     ],
     buttonText: 'Maafin yaaa',
-    acceptedText: 'TMakasih udah mau mengerti Sampai ketemu direncana yang hanya tuhan dan aku yg tahu!',
+    acceptedText: 'Makasih udah mau mengerti Sampai ketemu direncana yang hanya tuhan dan aku yg tahu!',
   },
   memories: [
     {
