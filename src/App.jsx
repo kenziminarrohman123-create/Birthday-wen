@@ -18,7 +18,7 @@ import {
 // ==========================================
 const CONFIG = {
   recipientName: 'Amelia Tri Hapsary',
-  ageTitle: 'Happy Birthday Ke 20!',
+  ageTitle: 'Amel Jamet 20 tahun!',
   subtitle: 'Untuk seseorang yang telah berperan besar dihidupku walaupun dia gatau seberapa besar peran itu.',
   letterParagraphs: [
     'Selamat ulang tahun ya! Di hari di mana rotasi bumi berputar mengelilingi matahari secara utuh, aku cuma mau bilang terima kasih sudah bertahan dan aku tidak tahu kondisimu sekarang, semoga kamu tetap utuh.',
